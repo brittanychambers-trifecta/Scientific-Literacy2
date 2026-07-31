@@ -11,3 +11,9 @@ Software, accounts, and HPC access students need for this course's AI- and HPC-b
 - [ ] Logging onto the Morehouse Supercomputing Facility; link to doc
 - [ ] Accessing Jupyter via TAPIS; link to doc
 - [ ] Copying/transferring/running scripts on large datasets; walkthrough link
+
+## Module 08 (Health Disparities Case Study)
+- Pattern used: **config-only via guided prompts** — students don't write code; they give the AI assistant a scripted sequence of plain-language requests (see `modules/module-08-assignment.md`) and interpret the output.
+- CDC PLACES CSV download: https://www.cdc.gov/places (no account needed)
+- County Health Rankings & Roadmaps: https://www.countyhealthrankings.org (no account needed)
+- AI assistant: same one set up during onboarding, above; no HPC-specific setup required for the core (non-HPC-track) version
